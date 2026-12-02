@@ -16,6 +16,8 @@ class DiceTests(unittest.TestCase):
         for value in (0, 7, -1, True, 1.5, "3", None):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 compare_dice(value, 3)
+            with self.subTest(second=value), self.assertRaises(ValueError):
+                compare_dice(3, value)
 
 if __name__ == "__main__":
     unittest.main()
