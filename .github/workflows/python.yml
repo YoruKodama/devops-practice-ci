@@ -1,5 +1,5 @@
 name: Python checks
-on:
+"on":
   push:
     branches: [dev]
   pull_request:
